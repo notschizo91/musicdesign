@@ -326,3 +326,92 @@ body {
 .upload-button span {
   display: block;
 }
+
+/* Mode Selector */
+.mode-selector {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.mode-button {
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  color: rgba(0, 255, 255, 0.5);
+  padding: 8px 20px;
+  font-family: 'Orbitron', monospace;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.mode-button:hover {
+  border-color: rgba(0, 255, 255, 0.6);
+  color: rgba(0, 255, 255, 0.8);
+  background: rgba(0, 255, 255, 0.05);
+}
+
+.mode-button.active {
+  border-color: #0ff;
+  color: #0ff;
+  background: rgba(0, 255, 255, 0.1);
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+/* YouTube Input */
+.youtube-input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.youtube-input {
+  flex: 1;
+  background: rgba(0, 0, 0, 0.5);
+  border: 2px solid rgba(0, 255, 255, 0.3);
+  color: #0ff;
+  padding: 10px 15px;
+  font-family: 'Orbitron', monospace;
+  font-size: 0.9rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.youtube-input::placeholder {
+  color: rgba(0, 255, 255, 0.3);
+}
+
+.youtube-input:focus {
+  border-color: #0ff;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+  background: rgba(0, 255, 255, 0.05);
+}
+
+/* YouTube Notice */
+.youtube-notice {
+  margin-top: 15px;
+  padding: 10px;
+  background: rgba(255, 0, 255, 0.1);
+  border: 1px solid rgba(255, 0, 255, 0.3);
+  border-radius: 5px;
+  text-align: center;
+}
+
+.youtube-notice p {
+  margin: 5px 0;
+  color: #f0f;
+  font-size: 0.85rem;
+  text-shadow: 0 0 5px rgba(255, 0, 255, 0.5);
+}
+
+.notice-sub {
+  font-size: 0.75rem !important;
+  color: rgba(255, 0, 255, 0.7) !important;
+  font-style: italic;
+}

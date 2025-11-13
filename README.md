@@ -8,13 +8,15 @@ A trippy, cyberpunk-themed music visualizer built for phonk and techno tracks. F
 
 ## Features
 
-- **Real-time Audio Analysis** - Utilizes Web Audio API for precise frequency analysis
+- **Dual Mode Support** - Local audio (reactive) or YouTube playlists (algorithmic)
+- **Real-time Audio Analysis** - Utilizes Web Audio API for precise frequency analysis (local mode)
+- **YouTube Integration** - Play entire YouTube playlists with playlist navigation
 - **3D Particle System** - Dynamic particle tunnel that reacts to bass frequencies
 - **Reactive Glow Spheres** - Color-shifting orbs that pulse with high frequencies
 - **Tunnel Effects** - Rotating torus that responds to mid-range frequencies
 - **Cyberpunk Aesthetics** - Neon colors, glitch effects, and scanlines
-- **Frequency Bands** - Separated bass, mid, and high visualization
-- **Audio Upload** - Drag and drop your phonk tracks
+- **Frequency Bands** - Separated bass, mid, and high visualization (local mode)
+- **Playlist Navigation** - Previous/Next controls for YouTube playlists
 
 ## Tech Stack
 
@@ -23,6 +25,7 @@ A trippy, cyberpunk-themed music visualizer built for phonk and techno tracks. F
 - **Three.js** - 3D graphics engine
 - **Vite** - Build tool and dev server
 - **Web Audio API** - Audio processing and analysis
+- **YouTube IFrame API** - YouTube playlist integration
 
 ## Installation
 
@@ -52,15 +55,42 @@ npm run dev
 
 ## Usage
 
-1. Click **"UPLOAD TRACK"** to select an audio file (MP3, WAV, etc.)
-2. Click **"▶ PLAY"** to start the music and visualizations
-3. Watch the trippy cyberpunk visuals react to your phonk tracks!
+The visualizer supports two modes: **Local Audio** (reactive) and **YouTube** (algorithmic).
+
+### Mode 1: Local Audio (Reactive Visualization)
+
+1. Click the **"LOCAL AUDIO"** tab
+2. Click **"UPLOAD TRACK"** to select an audio file (MP3, WAV, etc.)
+3. Click **"▶ PLAY"** to start the music
+4. Watch the visuals react in real-time to bass, mid, and high frequencies!
+
+**Features:**
+- Real-time audio frequency analysis
+- Bass, Mid, High frequency band visualization
+- Particles, tunnels, and spheres react to actual music data
+
+### Mode 2: YouTube Playlists (Algorithmic Visualization)
+
+1. Click the **"YOUTUBE"** tab
+2. Paste a YouTube video or playlist URL (e.g., `https://www.youtube.com/watch?v=UP8x9QbTVno&list=RDUP8x9QbTVno`)
+3. Click **"LOAD"** to initialize the player
+4. Use **PREV**, **PLAY/PAUSE**, and **NEXT** to control playback
+
+**Note:** YouTube mode uses algorithmic animations (browser restrictions prevent direct audio analysis of YouTube videos). The visuals still look trippy and synchronize with time-based patterns optimized for phonk/techno tracks.
 
 ### Controls
 
+**Local Audio Mode:**
 - **UPLOAD TRACK** - Load an audio file from your device
 - **PLAY/PAUSE** - Control audio playback
 - **Audio Levels** - Real-time frequency band display (Bass, Mid, High)
+
+**YouTube Mode:**
+- **YouTube URL Input** - Paste video or playlist URL
+- **LOAD** - Initialize YouTube player
+- **PREV** - Previous track in playlist
+- **PLAY/PAUSE** - Control playback
+- **NEXT** - Next track in playlist
 
 ## Building for Production
 
